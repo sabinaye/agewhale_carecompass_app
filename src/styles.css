@@ -103,12 +103,15 @@ main { padding: 0.75rem 1rem 1.5rem; }
 .icon-btn.glass, .intake-bar .icon-btn { background: var(--glass); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 2px 10px rgba(19, 65, 79, 0.08); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
 
 .tabbar {
-  position: sticky; bottom: 14px; z-index: 10; display: flex; gap: 4px; margin: 0 auto 14px; width: calc(100% - 56px); max-width: 340px;
-  padding: 6px; border-radius: 999px; background: var(--glass);
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 8px 30px rgba(19, 65, 79, 0.14); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%);
+  /* Docked to the bottom edge of the screen (standard iOS tab bar). */
+  position: sticky; bottom: 0; z-index: 10; display: flex; margin: 0; width: 100%;
+  padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  background: rgba(249, 249, 251, 0.88); box-shadow: 0 -0.5px 0 rgba(60, 60, 67, 0.29);
+  backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%);
 }
-.tabbar button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 1px; box-shadow: none; border-radius: 999px; min-height: 54px; padding: 4px 0; background: none; color: #111; font-size: 0.75rem; font-weight: 600; }
-.tabbar button[aria-current='page'] { background: rgba(118, 118, 128, 0.14); color: var(--primary); }
+@media (min-width: 700px) { .tabbar { padding-bottom: 26px; } }
+.tabbar button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; box-shadow: none; border-radius: 12px; min-height: 50px; padding: 4px 0; background: none; color: #6b6b70; font-size: 0.6875rem; font-weight: 600; }
+.tabbar button[aria-current='page'] { color: var(--primary); }
 
 .actionbar {
   position: sticky; bottom: 0; z-index: 10; margin: 0; padding: 0.75rem 1rem 1.25rem; display: flex; gap: 0.5rem; flex-wrap: wrap;
