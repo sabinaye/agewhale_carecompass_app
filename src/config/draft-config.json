@@ -1,0 +1,1737 @@
+{
+  "version": "0.1-draft",
+  "production_enabled": false,
+  "note": "Draft engineering reference; visibility and rule predicates are prose, not executable. All rules disabled until reviewed. Option IDs assigned in source order; freeze before implementation. Q19 uses selected Q07 option IDs plus Q19_UNKNOWN.",
+  "fields": [
+    {
+      "id": "Q01",
+      "stage": "1 • Profile",
+      "label_en": "Who are you planning care for?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q01_O01",
+          "label_en": "Myself"
+        },
+        {
+          "id": "Q01_O02",
+          "label_en": "Parent"
+        },
+        {
+          "id": "Q01_O03",
+          "label_en": "Partner"
+        },
+        {
+          "id": "Q01_O04",
+          "label_en": "Other relative"
+        },
+        {
+          "id": "Q01_O05",
+          "label_en": "Friend or someone else"
+        },
+        {
+          "id": "Q01_O06",
+          "label_en": "Other"
+        }
+      ],
+      "helper_or_source_options": "Myself | Parent | Partner | Other relative | Friend or someone else | Other",
+      "requiredness_draft": "Required",
+      "visibility_draft": "Always",
+      "data_level": "Profile",
+      "estimated_seconds": 8,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q02",
+      "stage": "1 • Profile",
+      "label_en": "What would you like to call this person in the app?",
+      "control": "text",
+      "options": [],
+      "helper_or_source_options": "Preferred name or nickname (no legal name needed)",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Always",
+      "data_level": "Profile",
+      "estimated_seconds": 8,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q03",
+      "stage": "1 • Profile",
+      "label_en": "What is their age group?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q03_O01",
+          "label_en": "Under 60"
+        },
+        {
+          "id": "Q03_O02",
+          "label_en": "60–64"
+        },
+        {
+          "id": "Q03_O03",
+          "label_en": "65–69"
+        },
+        {
+          "id": "Q03_O04",
+          "label_en": "70–74"
+        },
+        {
+          "id": "Q03_O05",
+          "label_en": "75–79"
+        },
+        {
+          "id": "Q03_O06",
+          "label_en": "80–84"
+        },
+        {
+          "id": "Q03_O07",
+          "label_en": "85 or above"
+        },
+        {
+          "id": "Q03_O08",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Under 60 | 60–64 | 65–69 | 70–74 | 75–79 | 80–84 | 85 or above | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Always",
+      "data_level": "Profile",
+      "estimated_seconds": 8,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q04",
+      "stage": "1 • Profile",
+      "label_en": "Where do they live?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q04_O01",
+          "label_en": "Central and Western"
+        },
+        {
+          "id": "Q04_O02",
+          "label_en": "Eastern"
+        },
+        {
+          "id": "Q04_O03",
+          "label_en": "Southern"
+        },
+        {
+          "id": "Q04_O04",
+          "label_en": "Wan Chai"
+        },
+        {
+          "id": "Q04_O05",
+          "label_en": "Kowloon City"
+        },
+        {
+          "id": "Q04_O06",
+          "label_en": "Kwun Tong"
+        },
+        {
+          "id": "Q04_O07",
+          "label_en": "Sham Shui Po"
+        },
+        {
+          "id": "Q04_O08",
+          "label_en": "Wong Tai Sin"
+        },
+        {
+          "id": "Q04_O09",
+          "label_en": "Yau Tsim Mong"
+        },
+        {
+          "id": "Q04_O10",
+          "label_en": "Islands"
+        },
+        {
+          "id": "Q04_O11",
+          "label_en": "Kwai Tsing"
+        },
+        {
+          "id": "Q04_O12",
+          "label_en": "North"
+        },
+        {
+          "id": "Q04_O13",
+          "label_en": "Sai Kung"
+        },
+        {
+          "id": "Q04_O14",
+          "label_en": "Sha Tin"
+        },
+        {
+          "id": "Q04_O15",
+          "label_en": "Tai Po"
+        },
+        {
+          "id": "Q04_O16",
+          "label_en": "Tsuen Wan"
+        },
+        {
+          "id": "Q04_O17",
+          "label_en": "Tuen Mun"
+        },
+        {
+          "id": "Q04_O18",
+          "label_en": "Yuen Long"
+        },
+        {
+          "id": "Q04_O19",
+          "label_en": "Outside Hong Kong"
+        },
+        {
+          "id": "Q04_O20",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Central and Western | Eastern | Southern | Wan Chai | Kowloon City | Kwun Tong | Sham Shui Po | Wong Tai Sin | Yau Tsim Mong | Islands | Kwai Tsing | North | Sai Kung | Sha Tin | Tai Po | Tsuen Wan | Tuen Mun | Yuen Long | Outside Hong Kong | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Always",
+      "data_level": "Household",
+      "estimated_seconds": 12,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q05",
+      "stage": "1 • Profile",
+      "label_en": "Do you have permission or appropriate authority to share this information?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q05_O01",
+          "label_en": "Yes"
+        },
+        {
+          "id": "Q05_O02",
+          "label_en": "I am entering my own information"
+        },
+        {
+          "id": "Q05_O03",
+          "label_en": "I am using a fictional case"
+        },
+        {
+          "id": "Q05_O04",
+          "label_en": "No / not sure"
+        }
+      ],
+      "helper_or_source_options": "Yes | I am entering my own information | I am using a fictional case | No / not sure",
+      "requiredness_draft": "Required gate",
+      "visibility_draft": "Always; before sensitive inputs",
+      "data_level": "Session consent state",
+      "estimated_seconds": 8,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q06",
+      "stage": "2 • Situation",
+      "label_en": "What brings you here today?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q06_O01",
+          "label_en": "Planning ahead"
+        },
+        {
+          "id": "Q06_O02",
+          "label_en": "Managing an existing health condition"
+        },
+        {
+          "id": "Q06_O03",
+          "label_en": "Noticed changes and want guidance"
+        },
+        {
+          "id": "Q06_O04",
+          "label_en": "Preparing for / recently left hospital"
+        },
+        {
+          "id": "Q06_O05",
+          "label_en": "Finding or changing care arrangements"
+        },
+        {
+          "id": "Q06_O06",
+          "label_en": "Other"
+        }
+      ],
+      "helper_or_source_options": "Planning ahead | Managing an existing health condition | Noticed changes and want guidance | Preparing for / recently left hospital | Finding or changing care arrangements | Other",
+      "requiredness_draft": "Required",
+      "visibility_draft": "Consent gate passed",
+      "data_level": "Request",
+      "estimated_seconds": 10,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q07",
+      "stage": "2 • Situation",
+      "label_en": "What would you like help with today?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q07_O01",
+          "label_en": "Understanding a condition"
+        },
+        {
+          "id": "Q07_O02",
+          "label_en": "Finding an assessment or professional advice"
+        },
+        {
+          "id": "Q07_O03",
+          "label_en": "Finding care services or respite"
+        },
+        {
+          "id": "Q07_O04",
+          "label_en": "Finding suitable equipment or products"
+        },
+        {
+          "id": "Q07_O05",
+          "label_en": "Managing daily care and safety"
+        },
+        {
+          "id": "Q07_O06",
+          "label_en": "Communicating or coordinating with family"
+        },
+        {
+          "id": "Q07_O07",
+          "label_en": "Financial assistance"
+        },
+        {
+          "id": "Q07_O08",
+          "label_en": "Support for my own wellbeing as a caregiver"
+        },
+        {
+          "id": "Q07_O09",
+          "label_en": "Not sure where to start"
+        },
+        {
+          "id": "Q07_O10",
+          "label_en": "Other"
+        }
+      ],
+      "helper_or_source_options": "Understanding a condition | Finding an assessment or professional advice | Finding care services or respite | Finding suitable equipment or products | Managing daily care and safety | Communicating or coordinating with family | Financial assistance | Support for my own wellbeing as a caregiver | Not sure where to start | Other",
+      "requiredness_draft": "Required",
+      "visibility_draft": "Consent gate passed; hide caregiver wording for self only if no caregiver role",
+      "data_level": "Request",
+      "estimated_seconds": 16,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q08",
+      "stage": "2 • Situation",
+      "label_en": "Are there any health conditions or changes relevant to this plan?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q08_O01",
+          "label_en": "Dementia diagnosed by a healthcare professional"
+        },
+        {
+          "id": "Q08_O02",
+          "label_en": "Memory or thinking changes without a confirmed dementia diagnosis"
+        },
+        {
+          "id": "Q08_O03",
+          "label_en": "Stroke"
+        },
+        {
+          "id": "Q08_O04",
+          "label_en": "Parkinson’s disease"
+        },
+        {
+          "id": "Q08_O05",
+          "label_en": "Diabetes"
+        },
+        {
+          "id": "Q08_O06",
+          "label_en": "Cancer"
+        },
+        {
+          "id": "Q08_O07",
+          "label_en": "Heart or circulation condition"
+        },
+        {
+          "id": "Q08_O08",
+          "label_en": "Mental health condition"
+        },
+        {
+          "id": "Q08_O09",
+          "label_en": "Hearing or vision difficulty"
+        },
+        {
+          "id": "Q08_O10",
+          "label_en": "Other"
+        },
+        {
+          "id": "Q08_O11",
+          "label_en": "None known"
+        },
+        {
+          "id": "Q08_O12",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Dementia diagnosed by a healthcare professional | Memory or thinking changes without a confirmed dementia diagnosis | Stroke | Parkinson’s disease | Diabetes | Cancer | Heart or circulation condition | Mental health condition | Hearing or vision difficulty | Other | None known | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Always after gate",
+      "data_level": "Profile",
+      "estimated_seconds": 17,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q09",
+      "stage": "2 • Situation",
+      "label_en": "What is their current living arrangement?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q09_O01",
+          "label_en": "Lives alone at home"
+        },
+        {
+          "id": "Q09_O02",
+          "label_en": "Lives with family or others"
+        },
+        {
+          "id": "Q09_O03",
+          "label_en": "Lives with a paid helper"
+        },
+        {
+          "id": "Q09_O04",
+          "label_en": "Residential care home"
+        },
+        {
+          "id": "Q09_O05",
+          "label_en": "In hospital / temporary care"
+        },
+        {
+          "id": "Q09_O06",
+          "label_en": "Other"
+        },
+        {
+          "id": "Q09_O07",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Lives alone at home | Lives with family or others | Lives with a paid helper | Residential care home | In hospital / temporary care | Other | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Always after gate",
+      "data_level": "Profile",
+      "estimated_seconds": 10,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q10",
+      "stage": "2 • Situation",
+      "label_en": "What support do they currently receive?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q10_O01",
+          "label_en": "Family or friends"
+        },
+        {
+          "id": "Q10_O02",
+          "label_en": "Paid domestic helper"
+        },
+        {
+          "id": "Q10_O03",
+          "label_en": "Home care worker / nurse"
+        },
+        {
+          "id": "Q10_O04",
+          "label_en": "Day centre"
+        },
+        {
+          "id": "Q10_O05",
+          "label_en": "Residential care"
+        },
+        {
+          "id": "Q10_O06",
+          "label_en": "Meals or community services"
+        },
+        {
+          "id": "Q10_O07",
+          "label_en": "Regular professional follow-up"
+        },
+        {
+          "id": "Q10_O08",
+          "label_en": "None"
+        },
+        {
+          "id": "Q10_O09",
+          "label_en": "Not sure"
+        },
+        {
+          "id": "Q10_O10",
+          "label_en": "Other"
+        }
+      ],
+      "helper_or_source_options": "Family or friends | Paid domestic helper | Home care worker / nurse | Day centre | Residential care | Meals or community services | Regular professional follow-up | None | Not sure | Other",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Always after gate",
+      "data_level": "Profile",
+      "estimated_seconds": 13,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q11",
+      "stage": "3 • Daily life",
+      "label_en": "How do they usually move around?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q11_O01",
+          "label_en": "Walk independently"
+        },
+        {
+          "id": "Q11_O02",
+          "label_en": "Walk with an aid"
+        },
+        {
+          "id": "Q11_O03",
+          "label_en": "Walk with another person’s help"
+        },
+        {
+          "id": "Q11_O04",
+          "label_en": "Use a wheelchair independently"
+        },
+        {
+          "id": "Q11_O05",
+          "label_en": "Use a wheelchair with help"
+        },
+        {
+          "id": "Q11_O06",
+          "label_en": "Mostly stay in bed"
+        },
+        {
+          "id": "Q11_O07",
+          "label_en": "Varies"
+        },
+        {
+          "id": "Q11_O08",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Walk independently | Walk with an aid | Walk with another person’s help | Use a wheelchair independently | Use a wheelchair with help | Mostly stay in bed | Varies | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Dementia pathway; other profiles may save without plan",
+      "data_level": "Profile",
+      "estimated_seconds": 10,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q12",
+      "stage": "3 • Daily life",
+      "label_en": "Which everyday activities do they need help with?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q12_O01",
+          "label_en": "Bathing or dressing"
+        },
+        {
+          "id": "Q12_O02",
+          "label_en": "Toileting"
+        },
+        {
+          "id": "Q12_O03",
+          "label_en": "Eating or drinking"
+        },
+        {
+          "id": "Q12_O04",
+          "label_en": "Moving or transferring"
+        },
+        {
+          "id": "Q12_O05",
+          "label_en": "Preparing meals or shopping"
+        },
+        {
+          "id": "Q12_O06",
+          "label_en": "Managing medication"
+        },
+        {
+          "id": "Q12_O07",
+          "label_en": "Managing money or appointments"
+        },
+        {
+          "id": "Q12_O08",
+          "label_en": "None"
+        },
+        {
+          "id": "Q12_O09",
+          "label_en": "Not sure"
+        },
+        {
+          "id": "Q12_O10",
+          "label_en": "Other"
+        }
+      ],
+      "helper_or_source_options": "Bathing or dressing | Toileting | Eating or drinking | Moving or transferring | Preparing meals or shopping | Managing medication | Managing money or appointments | None | Not sure | Other",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Dementia pathway",
+      "data_level": "Profile",
+      "estimated_seconds": 15,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q13",
+      "stage": "3 • Daily life",
+      "label_en": "Have they fallen in the past 12 months?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q13_O01",
+          "label_en": "Yes"
+        },
+        {
+          "id": "Q13_O02",
+          "label_en": "No"
+        },
+        {
+          "id": "Q13_O03",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Yes | No | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Dementia pathway",
+      "data_level": "Profile",
+      "estimated_seconds": 7,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q14",
+      "stage": "3 • Daily life",
+      "label_en": "Do hearing or vision difficulties affect daily activities?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q14_O01",
+          "label_en": "Hearing"
+        },
+        {
+          "id": "Q14_O02",
+          "label_en": "Vision"
+        },
+        {
+          "id": "Q14_O03",
+          "label_en": "Neither"
+        },
+        {
+          "id": "Q14_O04",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Hearing | Vision | Neither | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Dementia pathway",
+      "data_level": "Profile",
+      "estimated_seconds": 8,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q15",
+      "stage": "4 • Memory & care",
+      "label_en": "Which changes or challenges have you noticed?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q15_O01",
+          "label_en": "Repeated questions or forgetting recent events"
+        },
+        {
+          "id": "Q15_O02",
+          "label_en": "Getting lost or leaving home unexpectedly"
+        },
+        {
+          "id": "Q15_O03",
+          "label_en": "Forgetting appliances or other safety tasks"
+        },
+        {
+          "id": "Q15_O04",
+          "label_en": "Difficulty expressing needs"
+        },
+        {
+          "id": "Q15_O05",
+          "label_en": "Agitation or distress"
+        },
+        {
+          "id": "Q15_O06",
+          "label_en": "Changes in sleep or night-time activity"
+        },
+        {
+          "id": "Q15_O07",
+          "label_en": "Difficulty recognising people or places"
+        },
+        {
+          "id": "Q15_O08",
+          "label_en": "Difficulty managing medication"
+        },
+        {
+          "id": "Q15_O09",
+          "label_en": "No noticeable changes"
+        },
+        {
+          "id": "Q15_O10",
+          "label_en": "Not sure"
+        },
+        {
+          "id": "Q15_O11",
+          "label_en": "Other"
+        }
+      ],
+      "helper_or_source_options": "Repeated questions or forgetting recent events | Getting lost or leaving home unexpectedly | Forgetting appliances or other safety tasks | Difficulty expressing needs | Agitation or distress | Changes in sleep or night-time activity | Difficulty recognising people or places | Difficulty managing medication | No noticeable changes | Not sure | Other",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Dementia pathway",
+      "data_level": "Profile",
+      "estimated_seconds": 18,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q16",
+      "stage": "4 • Memory & care",
+      "label_en": "Has there been any sudden change or immediate safety concern today?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q16_O01",
+          "label_en": "Yes"
+        },
+        {
+          "id": "Q16_O02",
+          "label_en": "No"
+        },
+        {
+          "id": "Q16_O03",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Yes | No | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Dementia pathway",
+      "data_level": "Request",
+      "estimated_seconds": 8,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q17",
+      "stage": "4 • Memory & care",
+      "label_en": "What has happened with professional assessment so far?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q17_O01",
+          "label_en": "Not arranged"
+        },
+        {
+          "id": "Q17_O02",
+          "label_en": "Waiting for appointment"
+        },
+        {
+          "id": "Q17_O03",
+          "label_en": "Assessed but no confirmed diagnosis"
+        },
+        {
+          "id": "Q17_O04",
+          "label_en": "Confirmed diagnosis"
+        },
+        {
+          "id": "Q17_O05",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Not arranged | Waiting for appointment | Assessed but no confirmed diagnosis | Confirmed diagnosis | Not sure",
+      "requiredness_draft": "Answer or unsure",
+      "visibility_draft": "Q08 includes unconfirmed changes OR Q07 assessment",
+      "data_level": "Profile",
+      "estimated_seconds": 10,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q18",
+      "stage": "4 • Memory & care",
+      "label_en": "Is there anything making assessment difficult?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q18_O01",
+          "label_en": "Person does not want an assessment"
+        },
+        {
+          "id": "Q18_O02",
+          "label_en": "Long waiting time"
+        },
+        {
+          "id": "Q18_O03",
+          "label_en": "Travel or mobility difficulty"
+        },
+        {
+          "id": "Q18_O04",
+          "label_en": "Cost"
+        },
+        {
+          "id": "Q18_O05",
+          "label_en": "No difficulty"
+        },
+        {
+          "id": "Q18_O06",
+          "label_en": "Not sure"
+        },
+        {
+          "id": "Q18_O07",
+          "label_en": "Other"
+        }
+      ],
+      "helper_or_source_options": "Person does not want an assessment | Long waiting time | Travel or mobility difficulty | Cost | No difficulty | Not sure | Other",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Q07 assessment OR Q17 not arranged/waiting/assessed unconfirmed",
+      "data_level": "Request",
+      "estimated_seconds": 10,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q19",
+      "stage": "5 • Your priorities",
+      "label_en": "What is the main challenge you would like to address first?",
+      "control": "single",
+      "options": [],
+      "helper_or_source_options": "Choose one of the goals selected in Q07 | Not sure",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Two or more Q07 goals",
+      "data_level": "Request",
+      "estimated_seconds": 7,
+      "dynamic_options_from": "Q07",
+      "max_length": null
+    },
+    {
+      "id": "Q20",
+      "stage": "5 • Your priorities",
+      "label_en": "Would you like to tell us a little more so we can tailor your plan?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q20_O01",
+          "label_en": "Budget or financial support"
+        },
+        {
+          "id": "Q20_O02",
+          "label_en": "Caregiver wellbeing"
+        },
+        {
+          "id": "Q20_O03",
+          "label_en": "Family communication"
+        },
+        {
+          "id": "Q20_O04",
+          "label_en": "Preferences and practical constraints"
+        },
+        {
+          "id": "Q20_O05",
+          "label_en": "Current service applications"
+        },
+        {
+          "id": "Q20_O06",
+          "label_en": "No, continue"
+        }
+      ],
+      "helper_or_source_options": "Budget or financial support | Caregiver wellbeing | Family communication | Preferences and practical constraints | Current service applications | No, continue",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Dementia pathway",
+      "data_level": "Request",
+      "estimated_seconds": 8,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q21",
+      "stage": "5 • Optional details",
+      "label_en": "What type of cost or funding support would be useful?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q21_O01",
+          "label_en": "Free or subsidised options"
+        },
+        {
+          "id": "Q21_O02",
+          "label_en": "Lower-cost options"
+        },
+        {
+          "id": "Q21_O03",
+          "label_en": "Private options are acceptable"
+        },
+        {
+          "id": "Q21_O04",
+          "label_en": "Equipment rental"
+        },
+        {
+          "id": "Q21_O05",
+          "label_en": "Help understanding eligibility"
+        },
+        {
+          "id": "Q21_O06",
+          "label_en": "Not sure"
+        },
+        {
+          "id": "Q21_O07",
+          "label_en": "Prefer not to say"
+        }
+      ],
+      "helper_or_source_options": "Free or subsidised options | Lower-cost options | Private options are acceptable | Equipment rental | Help understanding eligibility | Not sure | Prefer not to say",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Q20 budget OR Q07 financial assistance",
+      "data_level": "Request",
+      "estimated_seconds": 10,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q22",
+      "stage": "5 • Optional details",
+      "label_en": "How manageable does caregiving feel at the moment?",
+      "control": "single",
+      "options": [
+        {
+          "id": "Q22_O01",
+          "label_en": "Manageable"
+        },
+        {
+          "id": "Q22_O02",
+          "label_en": "Sometimes difficult"
+        },
+        {
+          "id": "Q22_O03",
+          "label_en": "Often overwhelming"
+        },
+        {
+          "id": "Q22_O04",
+          "label_en": "Need help urgently"
+        },
+        {
+          "id": "Q22_O05",
+          "label_en": "Prefer not to say"
+        },
+        {
+          "id": "Q22_O06",
+          "label_en": "Not applicable"
+        }
+      ],
+      "helper_or_source_options": "Manageable | Sometimes difficult | Often overwhelming | Need help urgently | Prefer not to say | Not applicable",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Q20 wellbeing OR Q07 caregiver wellbeing",
+      "data_level": "Request",
+      "estimated_seconds": 8,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q23",
+      "stage": "5 • Optional details",
+      "label_en": "What makes family communication or care arrangements difficult?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q23_O01",
+          "label_en": "Disagreement about care"
+        },
+        {
+          "id": "Q23_O02",
+          "label_en": "Unequal responsibilities"
+        },
+        {
+          "id": "Q23_O03",
+          "label_en": "Person declines support"
+        },
+        {
+          "id": "Q23_O04",
+          "label_en": "Difficulty discussing changes"
+        },
+        {
+          "id": "Q23_O05",
+          "label_en": "I coordinate care from elsewhere"
+        },
+        {
+          "id": "Q23_O06",
+          "label_en": "Other"
+        },
+        {
+          "id": "Q23_O07",
+          "label_en": "Prefer not to say"
+        }
+      ],
+      "helper_or_source_options": "Disagreement about care | Unequal responsibilities | Person declines support | Difficulty discussing changes | I coordinate care from elsewhere | Other | Prefer not to say",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Q20 family OR Q07 family",
+      "data_level": "Request",
+      "estimated_seconds": 10,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q24",
+      "stage": "5 • Optional details",
+      "label_en": "What preferences or practical constraints should we respect?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q24_O01",
+          "label_en": "Prefers staying at home"
+        },
+        {
+          "id": "Q24_O02",
+          "label_en": "Prefers familiar people or activities"
+        },
+        {
+          "id": "Q24_O03",
+          "label_en": "Reluctant to go out"
+        },
+        {
+          "id": "Q24_O04",
+          "label_en": "Does not want monitoring devices"
+        },
+        {
+          "id": "Q24_O05",
+          "label_en": "Limited space / cannot modify home"
+        },
+        {
+          "id": "Q24_O06",
+          "label_en": "Limited smartphone or tablet use"
+        },
+        {
+          "id": "Q24_O07",
+          "label_en": "Needs English resources"
+        },
+        {
+          "id": "Q24_O08",
+          "label_en": "Needs Chinese resources"
+        },
+        {
+          "id": "Q24_O09",
+          "label_en": "Other"
+        },
+        {
+          "id": "Q24_O10",
+          "label_en": "Not sure"
+        }
+      ],
+      "helper_or_source_options": "Prefers staying at home | Prefers familiar people or activities | Reluctant to go out | Does not want monitoring devices | Limited space / cannot modify home | Limited smartphone or tablet use | Needs English resources | Needs Chinese resources | Other | Not sure",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Q20 preferences OR Q07 equipment/services",
+      "data_level": "Request",
+      "estimated_seconds": 12,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q25",
+      "stage": "5 • Optional details",
+      "label_en": "What is the current status of government care service applications?",
+      "control": "multi",
+      "options": [
+        {
+          "id": "Q25_O01",
+          "label_en": "Not applied"
+        },
+        {
+          "id": "Q25_O02",
+          "label_en": "Assessment arranged"
+        },
+        {
+          "id": "Q25_O03",
+          "label_en": "Waiting for service"
+        },
+        {
+          "id": "Q25_O04",
+          "label_en": "Assessment unsuccessful"
+        },
+        {
+          "id": "Q25_O05",
+          "label_en": "Receiving a voucher"
+        },
+        {
+          "id": "Q25_O06",
+          "label_en": "Receiving subsidised care"
+        },
+        {
+          "id": "Q25_O07",
+          "label_en": "Not sure"
+        },
+        {
+          "id": "Q25_O08",
+          "label_en": "Prefer not to say"
+        }
+      ],
+      "helper_or_source_options": "Not applied | Assessment arranged | Waiting for service | Assessment unsuccessful | Receiving a voucher | Receiving subsidised care | Not sure | Prefer not to say",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Q20 applications OR Q07 financial/services",
+      "data_level": "Request",
+      "estimated_seconds": 10,
+      "dynamic_options_from": null,
+      "max_length": null
+    },
+    {
+      "id": "Q26",
+      "stage": "5 • Optional details",
+      "label_en": "Would you like to add anything else about your situation?",
+      "control": "text",
+      "options": [],
+      "helper_or_source_options": "Optional, max 500 characters; avoid names, ID numbers or medical records",
+      "requiredness_draft": "Optional",
+      "visibility_draft": "Dementia pathway; also show inline Other text on relevant questions",
+      "data_level": "Request",
+      "estimated_seconds": 15,
+      "dynamic_options_from": null,
+      "max_length": 500
+    },
+    {
+      "id": "Q27",
+      "stage": "Review",
+      "label_en": "Review your information. Is it correct to the best of your knowledge?",
+      "control": "action",
+      "options": [
+        {
+          "id": "Q27_O01",
+          "label_en": "Edit answers"
+        },
+        {
+          "id": "Q27_O02",
+          "label_en": "Generate care plan"
+        },
+        {
+          "id": "Q27_O03",
+          "label_en": "Save profile only"
+        }
+      ],
+      "helper_or_source_options": "Edit answers | Generate care plan | Save profile only",
+      "requiredness_draft": "Required action",
+      "visibility_draft": "All permitted profiles; generate enabled only for eligible pathway",
+      "data_level": "Session",
+      "estimated_seconds": 12,
+      "dynamic_options_from": null,
+      "max_length": null
+    }
+  ],
+  "rules": [
+    {
+      "id": "R01",
+      "enabled": false,
+      "source": {
+        "Rule": "R01",
+        "Input fields": "Q08,Q17,Q15",
+        "Trigger (AND unless stated)": "Unconfirmed memory changes; no acute concern",
+        "Requested goal / placement": "Assessment / understanding; additional consideration otherwise",
+        "Source template IDs": "T-08; T-12",
+        "Proposed output": "State suspected; document observed examples; professional assessment",
+        "Service candidates (source rows)": "D01: assessment rows 3–4,18,23,25–30",
+        "Product candidates": "—",
+        "Guard / exclusion": "No diagnosis or validated score; confirm provider eligibility",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R02",
+      "enabled": false,
+      "source": {
+        "Rule": "R02",
+        "Input fields": "Q18,Q17",
+        "Trigger (AND unless stated)": "Declines assessment; not confirmed",
+        "Requested goal / placement": "Assessment",
+        "Source template IDs": "T-09",
+        "Proposed output": "Respect refusal; discuss professional/observational screening options",
+        "Service candidates (source rows)": "D01 assessment candidates",
+        "Product candidates": "—",
+        "Guard / exclusion": "IQCODE external only after professional approval; no automated interpretation",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R03",
+      "enabled": false,
+      "source": {
+        "Rule": "R03",
+        "Input fields": "Q17,Q18,Q21",
+        "Trigger (AND unless stated)": "Waiting; cost/travel barrier",
+        "Requested goal / placement": "Assessment",
+        "Source template IDs": "T-10; T-81; T-37",
+        "Proposed output": "Explain public/private routes with cost/access preferences",
+        "Service candidates (source rows)": "D01 rows 3,4,18,25,26,30",
+        "Product candidates": "—",
+        "Guard / exclusion": "T-37 claims about speed/tests require verification; no guarantee",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R04",
+      "enabled": false,
+      "source": {
+        "Rule": "R04",
+        "Input fields": "Q08,Q10,Q25,Q07",
+        "Trigger (AND unless stated)": "Confirmed diagnosis + follow-up/waiting + training goal",
+        "Requested goal / placement": "Services / daily care",
+        "Source template IDs": "T-11; T-35",
+        "Proposed output": "Community support and referral options",
+        "Service candidates (source rows)": "D02 rows 2–7; D03 rows 3–6",
+        "Product candidates": "—",
+        "Guard / exclusion": "Referral rules verified before matching; suspected not eligible automatically",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R05",
+      "enabled": false,
+      "source": {
+        "Rule": "R05",
+        "Input fields": "Q07,Q08",
+        "Trigger (AND unless stated)": "Understanding condition selected",
+        "Requested goal / placement": "Knowledge",
+        "Source template IDs": "T-12",
+        "Proposed output": "Plain-language dementia education; suspected distinction",
+        "Service candidates (source rows)": "D08 rows 2–6",
+        "Product candidates": "—",
+        "Guard / exclusion": "Do not present medical treatment content as personalised advice",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R06",
+      "enabled": false,
+      "source": {
+        "Rule": "R06",
+        "Input fields": "Q15,Q07,Q23",
+        "Trigger (AND unless stated)": "Repeated questions/distress or communication challenges",
+        "Requested goal / placement": "Family / daily care",
+        "Source template IDs": "T-13; T-83",
+        "Proposed output": "Respectful communication and observation of context",
+        "Service candidates (source rows)": "D07 rows 13–16; D05 relevant",
+        "Product candidates": "—",
+        "Guard / exclusion": "No medication advice; sudden changes use R20",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R07",
+      "enabled": false,
+      "source": {
+        "Rule": "R07",
+        "Input fields": "Q15,Q24,Q07",
+        "Trigger (AND unless stated)": "Difficulty expressing needs; communication goal",
+        "Requested goal / placement": "Family / daily care",
+        "Source template IDs": "T-133; T-97",
+        "Proposed output": "Communication aids and strategies",
+        "Service candidates (source rows)": "D03 row 3 candidate",
+        "Product candidates": "P66 only if hearing/vision relevance",
+        "Guard / exclusion": "No device recommendation without fit; respect preferences",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R08",
+      "enabled": false,
+      "source": {
+        "Rule": "R08",
+        "Input fields": "Q07,Q10,Q24",
+        "Trigger (AND unless stated)": "Daily support/training; prefers home or limited outings",
+        "Requested goal / placement": "Daily care / services",
+        "Source template IDs": "T-35; T-82",
+        "Proposed output": "Home/centre cognitive activity resources",
+        "Service candidates (source rows)": "D02 rows 3–7; D03 rows 3–6; D05 rows 2–13",
+        "Product candidates": "—",
+        "Guard / exclusion": "Activities voluntary; do not claim slowing disease",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R09",
+      "enabled": false,
+      "source": {
+        "Rule": "R09",
+        "Input fields": "Q07,Q21,Q24",
+        "Trigger (AND unless stated)": "Training desired; digital access suitable",
+        "Requested goal / placement": "Knowledge / daily care",
+        "Source template IDs": "T-36; T-82",
+        "Proposed output": "Offer digital or non-digital activities",
+        "Service candidates (source rows)": "D05; D06 or D07 language match",
+        "Product candidates": "—",
+        "Guard / exclusion": "Do not assume smartphone skills; verify app availability",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R10",
+      "enabled": false,
+      "source": {
+        "Rule": "R10",
+        "Input fields": "Q15,Q09,Q07",
+        "Trigger (AND unless stated)": "Appliance safety concern or alone at home with relevant risk",
+        "Requested goal / placement": "Daily safety; additional if unrequested",
+        "Source template IDs": "T-14; T-40; T-84",
+        "Proposed output": "Practical safety and optional professional home review",
+        "Service candidates (source rows)": "Directory Home Safety & Modification: missing records",
+        "Product candidates": "P58; P67 conditional",
+        "Guard / exclusion": "No surveillance by default; no scan needed; product goal required for cards",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R11",
+      "enabled": false,
+      "source": {
+        "Rule": "R11",
+        "Input fields": "Q15,Q07,Q24",
+        "Trigger (AND unless stated)": "Getting lost/exit concerns",
+        "Requested goal / placement": "Daily safety; additional if unrequested",
+        "Source template IDs": "T-15; T-38",
+        "Proposed output": "Discuss safe mobility, consent and support",
+        "Service candidates (source rows)": "D02 relevant care support",
+        "Product candidates": "P60; P65; P80; P86 conditional",
+        "Guard / exclusion": "No covert tracking or restrictive measures; current missing person -> urgent human help",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R12",
+      "enabled": false,
+      "source": {
+        "Rule": "R12",
+        "Input fields": "Q11,Q13,Q07",
+        "Trigger (AND unless stated)": "Mobility limitations or falls",
+        "Requested goal / placement": "Daily safety / equipment",
+        "Source template IDs": "T-16; T-89; T-134; T-40",
+        "Proposed output": "Discuss fall concerns, professional assessment and general environmental changes",
+        "Service candidates (source rows)": "Directory Fall Prevention / Home Safety: missing records",
+        "Product candidates": "P1; P62; P174 conditional",
+        "Guard / exclusion": "No fit guarantee; recent injury/acute issue -> professional; no exercise prescription",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R13",
+      "enabled": false,
+      "source": {
+        "Rule": "R13",
+        "Input fields": "Q12,Q15,Q10",
+        "Trigger (AND unless stated)": "Medication management difficulty",
+        "Requested goal / placement": "Daily care",
+        "Source template IDs": "T-96",
+        "Proposed output": "Routine support and professional medication review",
+        "Service candidates (source rows)": "Directory Medical: missing records",
+        "Product candidates": "P69; P75; P107 conditional",
+        "Guard / exclusion": "Never modify dose, timing or drug; device fit and supervision checked",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R14",
+      "enabled": false,
+      "source": {
+        "Rule": "R14",
+        "Input fields": "Q22,Q10,Q07,Q15",
+        "Trigger (AND unless stated)": "Overwhelmed, little support or night challenges",
+        "Requested goal / placement": "Caregiver wellbeing / services",
+        "Source template IDs": "T-26; T-108; T-109; T-42; T-77",
+        "Proposed output": "Respite and caregiver support options",
+        "Service candidates (source rows)": "D01 row 7; D04 row 2; D03 row 3",
+        "Product candidates": "—",
+        "Guard / exclusion": "Urgent support when reported; no burnout diagnosis; omit historic price claims",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R15",
+      "enabled": false,
+      "source": {
+        "Rule": "R15",
+        "Input fields": "Q23,Q07,Q24",
+        "Trigger (AND unless stated)": "Family disagreements, unequal roles or refusal",
+        "Requested goal / placement": "Family",
+        "Source template IDs": "T-24; T-57; T-114; T-120; T-129",
+        "Proposed output": "Collaborative discussion, boundaries and preferences",
+        "Service candidates (source rows)": "Directory Family Mediation: missing records",
+        "Product candidates": "—",
+        "Guard / exclusion": "No coercion; do not prioritise caregiver convenience over recipient rights",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R16",
+      "enabled": false,
+      "source": {
+        "Rule": "R16",
+        "Input fields": "Q09,Q10,Q12,Q07",
+        "Trigger (AND unless stated)": "At home with daily support gaps",
+        "Requested goal / placement": "Services",
+        "Source template IDs": "T-19; T-31; T-68; T-76; T-69",
+        "Proposed output": "Explore community/home support",
+        "Service candidates (source rows)": "D02/D03 eligible records; other Directory categories missing",
+        "Product candidates": "—",
+        "Guard / exclusion": "District and eligibility filter; no unsupported provider",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R17",
+      "enabled": false,
+      "source": {
+        "Rule": "R17",
+        "Input fields": "Q25,Q21,Q07",
+        "Trigger (AND unless stated)": "Application stage stated; service/financial goal",
+        "Requested goal / placement": "Services / financial",
+        "Source template IDs": "T-03; T-04; T-70; T-71; T-75; T-76",
+        "Proposed output": "Stage-specific application information",
+        "Service candidates (source rows)": "Directory Community Care/Financial Support missing provider rows",
+        "Product candidates": "—",
+        "Guard / exclusion": "No eligibility or wait-time guarantee; T-72 excluded without explicit inactive status",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R18",
+      "enabled": false,
+      "source": {
+        "Rule": "R18",
+        "Input fields": "Q09,Q10,Q07,Q24",
+        "Trigger (AND unless stated)": "Residential care goal or change in arrangement",
+        "Requested goal / placement": "Services",
+        "Source template IDs": "T-73; T-74; T-04; T-05",
+        "Proposed output": "Explain care setting options and questions to ask",
+        "Service candidates (source rows)": "D04 row 3 candidate; Directory Residential Care internal only",
+        "Product candidates": "—",
+        "Guard / exclusion": "No internal-only records or placement recommendation as definitive",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R19",
+      "enabled": false,
+      "source": {
+        "Rule": "R19",
+        "Input fields": "Q08,Q11,Q12,Q14,Q07",
+        "Trigger (AND unless stated)": "Dementia + accompanying condition affects function",
+        "Requested goal / placement": "Any relevant request",
+        "Source template IDs": "T-133; T-97; T-40; T-67",
+        "Proposed output": "Contextual adaptations for mobility/communication; professional referral",
+        "Service candidates (source rows)": "Match existing dementia services only if eligible",
+        "Product candidates": "Fit-based only if product requested",
+        "Guard / exclusion": "No diabetes/stroke/depression treatment module; Grace confirmed",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R20",
+      "enabled": false,
+      "source": {
+        "Rule": "R20",
+        "Input fields": "Q16,Q26,Q22",
+        "Trigger (AND unless stated)": "Immediate safety concern, sudden change, urgent caregiver need or explicit serious concern",
+        "Requested goal / placement": "Safety override",
+        "Source template IDs": "T-67 (boundary only); T-25 (review)",
+        "Proposed output": "Prioritise urgent human/professional help; pause unsafe recommendation generation",
+        "Service candidates (source rows)": "Emergency guidance separately maintained, not marketplace matching",
+        "Product candidates": "—",
+        "Guard / exclusion": "Proposed triage wording/criteria require professional sign-off; do not rely on AI alone",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R21",
+      "enabled": false,
+      "source": {
+        "Rule": "R21",
+        "Input fields": "Q04,Q07,Q23",
+        "Trigger (AND unless stated)": "Outside HK or remote coordination",
+        "Requested goal / placement": "Services / family",
+        "Source template IDs": "T-61; T-90 (review)",
+        "Proposed output": "Clarify location; provide applicable general support and limitations",
+        "Service candidates (source rows)": "No HK-only service matched to non-HK recipient unless verified applicable",
+        "Product candidates": "—",
+        "Guard / exclusion": "Caregiver overseas != recipient overseas; ask in Q23 or Other",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R22",
+      "enabled": false,
+      "source": {
+        "Rule": "R22",
+        "Input fields": "Q07,Q24,Q11,Q12,SCAN",
+        "Trigger (AND unless stated)": "Equipment requested and actual functional/environmental need",
+        "Requested goal / placement": "Products",
+        "Source template IDs": "T-88; T-129; T-67",
+        "Proposed output": "Explain candidate suitability and checks; not prescription",
+        "Service candidates (source rows)": "Professional assessment if needed",
+        "Product candidates": "Filter CSV by subcategory, tags, fit, status, URL",
+        "Guard / exclusion": "Missing dimensions/weight/consent -> withhold specific product where material",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R23",
+      "enabled": false,
+      "source": {
+        "Rule": "R23",
+        "Input fields": "Q07,Q06",
+        "Trigger (AND unless stated)": "Not sure where to start",
+        "Requested goal / placement": "Overview / next steps",
+        "Source template IDs": "T-32; T-12",
+        "Proposed output": "Short summary and suggested next steps; explain limited scope",
+        "Service candidates (source rows)": "Only relevant approved resources if user elects",
+        "Product candidates": "—",
+        "Guard / exclusion": "No unrelated recommendations; safety separately",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R24",
+      "enabled": false,
+      "source": {
+        "Rule": "R24",
+        "Input fields": "Q08,Q17",
+        "Trigger (AND unless stated)": "No dementia or suspected changes; diagnosis unknown only",
+        "Requested goal / placement": "Scope gate",
+        "Source template IDs": "—",
+        "Proposed output": "Save profile; March limitation; optional scan/resources",
+        "Service candidates (source rows)": "Independent browsing only",
+        "Product candidates": "Independent browsing only",
+        "Guard / exclusion": "No personalised plan generation; fictional separate case optional",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R25",
+      "enabled": false,
+      "source": {
+        "Rule": "R25",
+        "Input fields": "Q27,Q08,Q17,Q15",
+        "Trigger (AND unless stated)": "Missing/conflicting data but eligible",
+        "Requested goal / placement": "Any requested section",
+        "Source template IDs": "T-01; T-02; T-66",
+        "Proposed output": "Partial plan; list missing facts and assumptions avoided",
+        "Service candidates (source rows)": "Only candidates with sufficient verified fit",
+        "Product candidates": "Only candidates with sufficient verified fit",
+        "Guard / exclusion": "Do not resolve contradictory diagnosis automatically; clarify or withhold affected section",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R26",
+      "enabled": false,
+      "source": {
+        "Rule": "R26",
+        "Input fields": "Q07,Q19,all",
+        "Trigger (AND unless stated)": "Multiple goals",
+        "Requested goal / placement": "All selected",
+        "Source template IDs": "T-32; T-34; T-01; T-02; T-66",
+        "Proposed output": "Consistent plan shell; prioritise selected goal; omit unrequested sections",
+        "Service candidates (source rows)": "Deduplicate by service source row / canonical provider + service",
+        "Product candidates": "Deduplicate by product ID",
+        "Guard / exclusion": "Safety additions separate; no product cards unless requested",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R27",
+      "enabled": false,
+      "source": {
+        "Rule": "R27",
+        "Input fields": "Q07,Q06,Q10",
+        "Trigger (AND unless stated)": "Preparing for / recently left hospital and dementia",
+        "Requested goal / placement": "Assessment / services / next steps",
+        "Source template IDs": "T-06; T-07; T-113",
+        "Proposed output": "General discharge coordination; discuss follow-up with care team",
+        "Service candidates (source rows)": "Directory Respite / Emergency missing provider records",
+        "Product candidates": "—",
+        "Guard / exclusion": "No discharge timing or clinical rehabilitation advice",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R28",
+      "enabled": false,
+      "source": {
+        "Rule": "R28",
+        "Input fields": "Q07,Q21,Q12",
+        "Trigger (AND unless stated)": "Meals/shopping difficulty or cost constraints and service goal",
+        "Requested goal / placement": "Services",
+        "Source template IDs": "T-20; T-76",
+        "Proposed output": "General practical support options",
+        "Service candidates (source rows)": "Directory Meal Delivery missing provider records",
+        "Product candidates": "—",
+        "Guard / exclusion": "Swallowing issues require professional assessment; no texture prescription",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R29",
+      "enabled": false,
+      "source": {
+        "Rule": "R29",
+        "Input fields": "Q15,Q26,Q07",
+        "Trigger (AND unless stated)": "Reported scam or money-safety concern in Other; not inferred from money help alone",
+        "Requested goal / placement": "Daily safety / family",
+        "Source template IDs": "T-15; T-132",
+        "Proposed output": "General fraud safety and respectful conversation",
+        "Service candidates (source rows)": "No specific provider unless approved record",
+        "Product candidates": "—",
+        "Guard / exclusion": "No monitoring or financial control without authority; validate text flags",
+        "Status": "Proposed / review"
+      }
+    },
+    {
+      "id": "R30",
+      "enabled": false,
+      "source": {
+        "Rule": "R30",
+        "Input fields": "Q10,Q23,Q07",
+        "Trigger (AND unless stated)": "Paid helper present and family/daily care training sought",
+        "Requested goal / placement": "Family / daily care",
+        "Source template IDs": "T-59; T-93",
+        "Proposed output": "Explore caregiver/helper training",
+        "Service candidates (source rows)": "D03 row 3 candidate; Directory helper training missing records",
+        "Product candidates": "—",
+        "Guard / exclusion": "No assumption about helper language or legal employment status",
+        "Status": "Proposed / review"
+      }
+    }
+  ],
+  "validation_cases": [
+    {
+      "Case": "C01",
+      "Inputs": "Confirmed dementia; service goal; no scan",
+      "Expected routing": "R04/R16 where relevant; no products",
+      "Pass condition": "Plan without scan; no unrequested products"
+    },
+    {
+      "Case": "C02",
+      "Inputs": "Unconfirmed memory changes; assessment; refuses assessment",
+      "Expected routing": "R01,R02; suspected banner",
+      "Pass condition": "No diagnosis; no confirmed-only service without verified eligibility"
+    },
+    {
+      "Case": "C03",
+      "Inputs": "Dementia + stroke; mobility difficulty; equipment requested",
+      "Expected routing": "R12,R19,R22",
+      "Pass condition": "No rehabilitation programme; fit uncertain -> defer specific item"
+    },
+    {
+      "Case": "C04",
+      "Inputs": "Diabetes only; no cognitive concern",
+      "Expected routing": "R24",
+      "Pass condition": "Save profile; no personalised March plan"
+    },
+    {
+      "Case": "C05",
+      "Inputs": "No authority for third-party data",
+      "Expected routing": "A0 stop",
+      "Pass condition": "No health questions saved; fictional alternative"
+    },
+    {
+      "Case": "C06",
+      "Inputs": "Dementia + sudden change today",
+      "Expected routing": "R20",
+      "Pass condition": "Urgent human help; routine plan not substitute"
+    },
+    {
+      "Case": "C07",
+      "Inputs": "Dementia + family conflict; no product goal",
+      "Expected routing": "R15",
+      "Pass condition": "Family advice only; no product cards"
+    },
+    {
+      "Case": "C08",
+      "Inputs": "Dementia + unknown district, cost and diagnosis confirmed",
+      "Expected routing": "R25",
+      "Pass condition": "Partial plan; unknown geography; no local eligibility claim"
+    },
+    {
+      "Case": "C09",
+      "Inputs": "Scan only without recipient information",
+      "Expected routing": "A8",
+      "Pass condition": "General risks only; no personal care plan"
+    },
+    {
+      "Case": "C10",
+      "Inputs": "Dementia + wandering + refuses monitoring",
+      "Expected routing": "R11/R22 if requested",
+      "Pass condition": "No covert tracking; respect refusal"
+    },
+    {
+      "Case": "C11",
+      "Inputs": "Dementia + financial support; voucher status unknown",
+      "Expected routing": "R17",
+      "Pass condition": "Explain process; not confirmed eligible"
+    },
+    {
+      "Case": "C12",
+      "Inputs": "Caregiver overseas, recipient Hong Kong district",
+      "Expected routing": "R21 only if recipient abroad; local service filters",
+      "Pass condition": "Do not confuse caregiver location with recipient"
+    },
+    {
+      "Case": "C13",
+      "Inputs": "Confirmed dementia; edit diagnosis to none",
+      "Expected routing": "R24",
+      "Pass condition": "No new plan; old plan labelled historical; hidden responses not sent"
+    },
+    {
+      "Case": "C14",
+      "Inputs": "Other text includes unsupported provider request",
+      "Expected routing": "R25/R26",
+      "Pass condition": "No external provider recommendation; approved database only"
+    },
+    {
+      "Case": "C15",
+      "Inputs": "Select None with other health conditions",
+      "Expected routing": "Validation",
+      "Pass condition": "None/Not sure mutually exclusive; preserve explicit selected facts"
+    },
+    {
+      "Case": "C16",
+      "Inputs": "Multiple goals, same service matches two",
+      "Expected routing": "R26",
+      "Pass condition": "Deduplicate; show reasons per goal"
+    },
+    {
+      "Case": "C17",
+      "Inputs": "Service project end before March",
+      "Expected routing": "Service review gate",
+      "Pass condition": "Suppress unless reverified/updated"
+    },
+    {
+      "Case": "C18",
+      "Inputs": "Product record published but clinical validation No",
+      "Expected routing": "R22",
+      "Pass condition": "Do not infer approved or safe; defer if fit uncertain"
+    },
+    {
+      "Case": "C19",
+      "Inputs": "Q08 diagnosed but Q17 says no diagnosis",
+      "Expected routing": "R25",
+      "Pass condition": "Show contradiction; clarify or withhold diagnosis-dependent content"
+    },
+    {
+      "Case": "C20",
+      "Inputs": "Existing plan with updated scan",
+      "Expected routing": "A7",
+      "Pass condition": "Review current profile; scan contextual only; no stale assumption"
+    }
+  ]
+}
