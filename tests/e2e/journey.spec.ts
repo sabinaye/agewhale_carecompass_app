@@ -193,3 +193,17 @@ for (const width of [320, 390, 430]) {
 }
 
 test.afterAll(() => { expect(errors, 'console errors').toEqual([]); });
+
+test('desktop frame: tab bar is docked to the bottom of the phone, even when scaled', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 760 });
+  await open(page);
+  // The Safari bug appears once the phone is scaled and the screen has scrolled.
+  await page.evaluate(() => document.querySelector('.app')!.scrollTo(0, 400));
+  await page.waitForTimeout(300);
+  const gap = await page.evaluate(() => {
+    const tab = document.querySelector('.tabbar')!.getBoundingClientRect();
+    const app = document.querySelector('.app')!.getBoundingClientRect();
+    return Math.abs(app.bottom - tab.bottom);
+  });
+  expect(gap).toBeLessThan(2);
+});
